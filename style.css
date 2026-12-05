@@ -234,9 +234,10 @@ button {
 
 .product-card img {
   width: 100%;
-  height: 220px;
-  object-fit: cover;
+  height: 230px;
+  object-fit: contain;
   display: block;
+  background: #e5e8df;
 }
 
 .product-info {
@@ -562,9 +563,10 @@ footer p {
 
 .product-card img {
   width: 100%;
-  height: 220px;
-  object-fit: cover;
+  height: 230px;
+  object-fit: contain;
   display: block;
+  background: #e5e8df;
 }
 
 .product-info {
@@ -602,7 +604,7 @@ footer p {
 
 .product-card img {
   height: 230px;
-  object-fit: cover;
+  object-fit: contain;
   background: #e5e8df;
 }
 
