@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TrailReady | Outdoor & Survival Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <a href="#" class="logo">TRAIL<span>READY</span></a>
+
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#categories">Categories</a>
+      <a href="#products">Shop</a>
+    </nav>
+
+    <button class="cart-button" id="cartButton">
+      🛒 Cart <span id="cartCount">0</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+  <div class="hero-content">
+    <p class="hero-eyebrow">GEAR UP. GET OUT THERE.</p>
+
+    <h1>Adventure<br>Starts Here.</h1>
+
+    <p class="hero-description">
+      Reliable outdoor equipment for your next journey.
+      Explore camping, hiking, survival gears
+      built for the outdoors.
+    </p>
+
+    <div class="hero-buttons">
+      <a href="#products" class="hero-button">Shop Collection</a>
+      <a href="#categories" class="hero-button hero-button-outline">
+        Explore Categories
+      </a>
+    </div>
+  </div>
+</section>
+
+    <section class="categories section" id="categories">
+      <div class="section-heading">
+        <p class="eyebrow">EXPLORE OUR STORE</p>
+        <h2>Shop by Category</h2>
+      </div>
+
+      <div class="category-grid">
+        <a href="#products" class="category-card">
+          <span>🏕️</span>
+          <h3>Camping</h3>
+        </a>
+
+        <a href="#products" class="category-card">
+          <span>🎒</span>
+          <h3>Hiking Gear</h3>
+        </a>
+
+        <a href="#products" class="category-card">
+          <span>🧭</span>
+          <h3>Survival</h3>
+        </a>
+
+      </div>
+    </section>
+
+    <section class="products section" id="products">
+  <div class="section-heading">
+    <p class="eyebrow">BUILT FOR ADVENTURE</p>
+    <h2>Featured Products</h2>
+    <p>Practical equipment for outdoor enthusiasts.</p>
+  </div>
+
+  <div class="product-tools">
+    <input type="search" id="productSearch" placeholder="Search products...">
+
+    <select id="categoryFilter">
+      <option value="all">All Categories</option>
+      <option value="camping">Camping</option>
+      <option value="hiking">Hiking</option>
+      <option value="accessories">Accessories</option>
+      <option value="survival">Survival</option>
+    </select>
+    <button type="button" id="clearFilters">
+        Clear Filter
+    </button>
+  </div>
+
+  <div class="product-grid">
+
+    <article class="product-card" data-category="camping">
+      <img src="https://s0.rbk.ru/v6_top_pics/media/img/2/12/346831925508122.webp"
+           alt="Camping tent">
+
+      <div class="product-info">
+        <p class="product-category">Camping</p>
+        <h3>Adventure Camping Tent</h3>
+        <p class="price">Rs. 12,500</p>
+        <button class="add-to-cart" data-name="Adventure Camping Tent" data-price="12500">
+          Add to Cart
+        </button>
+      </div>
+    </article>
+
+    <article class="product-card" data-category="hiking">
+      <img src="https://contents.mediadecathlon.com/p2861701/1cr1/k%24042375d91682d5c03245d21d9cadb4ed/mochila-trekking-38l-mh500.jpg?f=1024x0&format=auto"
+           alt="Outdoor backpack">
+
+      <div class="product-info">
+        <p class="product-category">Hiking</p>
+        <h3>Trail Backpack</h3>
+        <p class="price">Rs. 6,800</p>
+        <button class="add-to-cart" data-name="Trail Backpack" data-price="6800">
+          Add to Cart
+        </button>
+      </div>
+    </article>
+
+    <article class="product-card" data-category="accessories">
+      <img src="https://media.adeo.com/marketplace/MKP/90389336/8707f3cf93820f387b6e4c507ee2d90b.jpeg"
+           alt="Camping light">
+
+      <div class="product-info">
+        <p class="product-category">Accessories</p>
+        <h3>LED Camping Lantern</h3>
+        <p class="price">Rs. 2,400</p>
+        <button class="add-to-cart" data-name="LED Camping Lantern" data-price="2400">
+          Add to Cart
+        </button>
+      </div>
+    </article>
+
+    <article class="product-card" data-category="survival">
+      <img src="https://i.ebayimg.com/images/g/IC0AAeSwFh9p3Ims/s-l1200.webp"
+           alt="Outdoor survival gear">
+
+      <div class="product-info">
+        <p class="product-category">Survival</p>
+        <h3>Outdoor Essentials Kit</h3>
+        <p class="price">Rs. 4,200</p>
+        <button class="add-to-cart" data-name="Outdoor Essentials Kit" data-price="4200">
+          Add to Cart
+        </button>
+      </div>
+    </article>
+
+    <article class="product-card" data-category="survival">
+      <img src="https://www.kotte-zeller.de/%24WS/kotte-zeller-shop/websale8_shop-kotte-zeller-shop/produkte/medien/bilder/gross/93369_1.jpg"
+           alt="Sporting equipment">
+
+      <div class="product-info">
+        <p class="product-category">Survival</p>
+        <h3>CO₂ Sporting Air Pistol</h3>
+        <p class="price">Rs. 18,500</p>
+        <button class="add-to-cart" data-name="CO2 Sporting Air Pistol" data-price="18500">
+          Add to Cart
+        </button>
+      </div>
+    </article>
+
+<article class="product-card" data-category="camping">
+  <img
+    src="https://i5.walmartimages.com/seo/Wakeman-Outdoors-Cold-Weather-Mummy-Sleeping-Bag-Rated-to-25-F-Blue_39de00d6-9e4e-4fa4-a403-171f347d638b.8e147f395c3daa41140f1dec0debb2c3.jpeg"
+    alt="Camping sleeping bag outdoors">
+
+  <div class="product-info">
+    <p class="product-category">Camping</p>
+    <h3>Explorer Sleeping Bag</h3>
+    <p class="price">Rs. 5,500</p>
+
+    <button class="add-to-cart"
+      data-name="Explorer Sleeping Bag"
+      data-price="5500">
+      Add to Cart
+    </button>
+  </div>
+</article>
+
+<article class="product-card" data-category="camping">
+  <img
+    src="https://contents.mediadecathlon.com/p2863759/k%2490ca057a29c9e96be65e23117d357bc6/estufa-de-camping-de-gas-de-1-quemador-con-encendido-piezoelectrico-100.jpg"
+    alt="Portable camping stove">
+
+  <div class="product-info">
+    <p class="product-category">Camping</p>
+    <h3>Portable Camping Stove</h3>
+    <p class="price">Rs. 3,800</p>
+
+    <button class="add-to-cart"
+      data-name="Portable Camping Stove"
+      data-price="3800">
+      Add to Cart
+    </button>
+  </div>
+</article>
+
+<article class="product-card" data-category="hiking">
+  <img
+    src="https://media-www.atmosphere.ca/product/div-01-hardgoods/dpt-34-hiking-climbing/sdpt-24-poles-and-staffs/332846944/bd-trail-trekking-pole-n-s--5eba7e8d-cb20-44b3-a463-a71192e4e78d-jpgrendition.jpg"
+    alt="Hiking trail and trekking equipment">
+
+  <div class="product-info">
+    <p class="product-category">Hiking</p>
+    <h3>Trail Trekking Poles</h3>
+    <p class="price">Rs. 4,200</p>
+
+    <button class="add-to-cart"
+      data-name="Trail Trekking Poles"
+      data-price="4200">
+      Add to Cart
+    </button>
+  </div>
+</article>
+
+<article class="product-card" data-category="hiking">
+  <img
+    src="https://www.bepal.net/wp-content/uploads/2023/01/46653033563d5f0706a6b05_16885075.png"
+    alt="Outdoor hiking footwear">
+
+  <div class="product-info">
+    <p class="product-category">Hiking</p>
+    <h3>Trail Hiking Boots</h3>
+    <p class="price">Rs. 8,500</p>
+
+    <button class="add-to-cart"
+      data-name="Trail Hiking Boots"
+      data-price="8500">
+      Add to Cart
+    </button>
+  </div>
+</article>
+
+<article class="product-card" data-category="survival">
+  <img
+    src="https://kelpls.co.nz/cdn/shop/products/EmergencySpaceblanket.png?v=1655957465&width=800"
+    alt="Outdoor emergency survival equipment">
+
+  <div class="product-info">
+    <p class="product-category">Survival</p>
+    <h3>Emergency Thermal Blanket</h3>
+    <p class="price">Rs. 650</p>
+
+    <button class="add-to-cart"
+      data-name="Emergency Thermal Blanket"
+      data-price="650">
+      Add to Cart
+    </button>
+  </div>
+</article>
+
+<article class="product-card" data-category="survival">
+  <img
+    src="https://assets.trailspace.com/assets/1/5/d/9310557/4in-ferro-rod.jpg"
+    alt="Outdoor survival gear">
+
+  <div class="product-info">
+    <p class="product-category">Survival</p>
+    <h3>Ferro Rod Fire Starter</h3>
+    <p class="price">Rs. 1,200</p>
+
+    <button class="add-to-cart"
+      data-name="Ferro Rod Fire Starter"
+      data-price="1200">
+      Add to Cart
+    </button>
+  </div>
+</article>
+
+<article class="product-card" data-category="accessories">
+  <img
+    src="https://i5.walmartimages.com/asr/c83f8f49-6c49-44c9-8601-8ee4295031fc.ed41e60ec47b14d3707327c437b18150.jpeg?odnBg=FFFFFF&odnHeight=768&odnWidth=768"
+    alt="LED outdoor flashlight">
+
+  <div class="product-info">
+    <p class="product-category">Accessories</p>
+    <h3>LED Camping Flashlight</h3>
+    <p class="price">Rs. 2,800</p>
+
+    <button class="add-to-cart"
+      data-name="LED Camping Flashlight"
+      data-price="2800">
+      Add to Cart
+    </button>
+  </div>
+</article>
+
+<article class="product-card" data-category="accessories">
+  <img
+    src="https://www.bricoman.pl/media/catalog/product/a/f/f/7/narzedzie_wielofunkcyjne_multi_tool_20226962_picture.jpeg?bg-color=255%2C255%2C255&canvas=2000%3A2000&fit=bounds&height=2000&quality=80&width=2000"
+    alt="Outdoor equipment">
+
+  <div class="product-info">
+    <p class="product-category">Accessories</p>
+    <h3>Outdoor Multi-tool</h3>
+    <p class="price">Rs. 3,500</p>
+
+    <button class="add-to-cart"
+      data-name="Outdoor Multi-tool"
+      data-price="3500">
+      Add to Cart
+    </button>
+  </div>
+</article>
+
+<article class="product-card" data-category="camping">
+  <img
+    src="https://contents.mediadecathlon.com/p2497867/k%24970a7bab2d0310b6c46c610f8a4bd6b4/sq/lampe-frontale-rechargeable-300-lumens-hl500-usb-v3.jpg?f=646x646&format=auto"
+    alt="Rechargeable outdoor headlamp">
+
+  <div class="product-info">
+    <p class="product-category">Camping</p>
+    <h3>Rechargeable Headlamp</h3>
+    <p class="price">Rs. 2,500</p>
+
+    <button class="add-to-cart"
+      data-name="Rechargeable Headlamp"
+      data-price="2500">
+      Add to Cart
+    </button>
+  </div>
+</article>
+
+<article class="product-card" data-category="survival">
+  <img
+    src="https://cdn11.bigcommerce.com/s-xhsipki9fu/images/stencil/original/products/9796/99055/SS24.IcelandicBlue.1__74266.1698676271.jpg"
+    alt="Portable personal water filter straw">
+
+  <div class="product-info">
+    <p class="product-category">Survival</p>
+    <h3>Portable Water Filter</h3>
+    <p class="price">Rs. 4,500</p>
+
+    <button class="add-to-cart"
+      data-name="Portable Water Filter"
+      data-price="4500">
+      Add to Cart
+    </button>
+  </div>
+</article>
+
+<article class="product-card" data-category="survival">
+  <img
+    src="images/navigation-compass.jpeg"
+    alt="Outdoor navigation compass">
+
+  <div class="product-info">
+    <p class="product-category">Survival</p>
+    <h3>Navigation Compass</h3>
+    <p class="price">Rs. 1,800</p>
+
+    <button class="add-to-cart"
+      data-name="Navigation Compass"
+      data-price="1800">
+      Add to Cart
+    </button>
+  </div>
+</article>
+
+<article class="product-card" data-category="accessories">
+  <img
+    src="images/waterproof-dry-bag.png.jpeg"
+    alt="Waterproof roll-top dry bag">
+
+  <div class="product-info">
+    <p class="product-category">Accessories</p>
+    <h3>Waterproof Dry Bag</h3>
+    <p class="price">Rs. 2,200</p>
+
+    <button class="add-to-cart"
+      data-name="Waterproof Dry Bag"
+      data-price="2200">
+      Add to Cart
+    </button>
+  </div>
+</article>
+
+<article class="product-card" data-category="camping">
+  <img
+    src="images/camping-tarp.png.jpeg"
+    alt="Olive green camping tarp shelter">
+
+  <div class="product-info">
+    <p class="product-category">Camping</p>
+    <h3>Camping Tarp</h3>
+    <p class="price">Rs. 3,500</p>
+
+    <button class="add-to-cart"
+      data-name="Camping Tarp"
+      data-price="3500">
+      Add to Cart
+    </button>
+  </div>
+</article>
+
+<article class="product-card" data-category="survival">
+  <img
+    src="images/first-aid-kit.png.jpeg"
+    alt="Compact outdoor first aid kit">
+
+  <div class="product-info">
+    <p class="product-category">Survival</p>
+    <h3>Outdoor First Aid Kit</h3>
+    <p class="price">Rs. 2,000</p>
+
+    <button class="add-to-cart"
+      data-name="Outdoor First Aid Kit"
+      data-price="2000">
+      Add to Cart
+    </button>
+  </div>
+</article>
+
+<article class="product-card" data-category="survival">
+  <img
+    src="images/wind-up-flash.png.jpeg"
+    alt="Hand-crank wind-up emergency flashlight">
+
+  <div class="product-info">
+    <p class="product-category">Survival</p>
+    <h3>Wind-up Emergency Flashlight</h3>
+    <p class="price">Rs. 2,800</p>
+
+    <button class="add-to-cart"
+      data-name="Wind-up Emergency Flashlight"
+      data-price="2800">
+      Add to Cart
+    </button>
+  </div>
+</article>
+
+<article class="product-card" data-category="survival">
+  <img
+    src="images/emergency-candle.png.jpeg"
+    alt="Emergency survival candle">
+
+  <div class="product-info">
+    <p class="product-category">Survival</p>
+    <h3>Emergency Candle</h3>
+    <p class="price">Rs. 600</p>
+
+    <button class="add-to-cart"
+      data-name="Emergency Candle"
+      data-price="600">
+      Add to Cart
+    </button>
+  </div>
+</article>
+
+  </div>
+</section>
+
+    <section class="sporting section" id="sporting">
+  <div class="sporting-content">
+    <p class="eyebrow">ADVENTURE & SURVIVAL GEAR</p>
+
+<h2>Be Ready for the Unexpected.<br>Explore with Confidence.</h2>
+
+<p>
+  Discover dependable gear for camping, hiking, and outdoor survival.
+  Explore with confidence and stay prepared for the unexpected.
+</p>
+
+<a href="#products" class="secondary-button">
+  Shop All Gear
+</a>
+  </div>
+</section>
+
+    <section class="cart-section section" id="cart">
+      <div class="section-heading">
+        <p class="eyebrow">YOUR SELECTION</p>
+        <h2>Shopping Cart</h2>
+      </div>
+
+      <div id="cartItems">
+        <p class="empty-cart">Your cart is currently empty.</p>
+      </div>
+
+      <div class="cart-summary">
+        <h3>Total: <span id="cartTotal">Rs. 0</span></h3>
+        <button id="checkoutButton" class="primary-button">
+          Proceed to Checkout
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a href="#" class="logo">TRAIL<span>READY</span></a>
+    <p>Outdoor gear for wherever the trail leads.</p>
+    <p class="footer-note">Your adventure starts here.</p>
+    <a href="https://wa.me/923001234567"
+   class="whatsapp-button"
+   target="_blank">
+  Contact Us on WhatsApp
+</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
